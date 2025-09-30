@@ -1,0 +1,83 @@
+{
+  "paths": [
+    {
+      "_path": "Library/bin/aws-c-auth.dll",
+      "path_type": "hardlink",
+      "sha256": "a0ac9f6160e317431ec743f0ce6cb68c87741eb54cab839a02a4a92afedc7c0d",
+      "size_in_bytes": 160256
+    },
+    {
+      "_path": "Library/include/aws/auth/auth.h",
+      "path_type": "hardlink",
+      "sha256": "f04b75b4dc15f428b41c6089357dda22708b9bd14117d6fc37ed8f14f6b68732",
+      "size_in_bytes": 2714
+    },
+    {
+      "_path": "Library/include/aws/auth/aws_imds_client.h",
+      "path_type": "hardlink",
+      "sha256": "c8fd927bb4c23b23bf9bb37dc459346d7d5fe01271d411d44942b1c3f635f894",
+      "size_in_bytes": 17302
+    },
+    {
+      "_path": "Library/include/aws/auth/credentials.h",
+      "path_type": "hardlink",
+      "sha256": "9f91997dd7821eb3dfdb94717394e9661f604da1c1d0e0c7ed0275e5744281a5",
+      "size_in_bytes": 35556
+    },
+    {
+      "_path": "Library/include/aws/auth/exports.h",
+      "path_type": "hardlink",
+      "sha256": "283982d87ad7d36eb6538cb9ef282f0d95a9fa5af73287f48b673d1da90ae625",
+      "size_in_bytes": 919
+    },
+    {
+      "_path": "Library/include/aws/auth/signable.h",
+      "path_type": "hardlink",
+      "sha256": "74c46de25bbb986751a2b7d1744f56e6027c018fd49fa615e0e8803c4c88a54c",
+      "size_in_bytes": 8372
+    },
+    {
+      "_path": "Library/include/aws/auth/signing.h",
+      "path_type": "hardlink",
+      "sha256": "27c2ec09c0cfa2eeb52f2008f5205f4ae77be60ced98e966f3253e41833703b5",
+      "size_in_bytes": 5327
+    },
+    {
+      "_path": "Library/include/aws/auth/signing_config.h",
+      "path_type": "hardlink",
+      "sha256": "6b3269f03f7e420f2bf56d4e859935ca7a30378fd8313dbe8dcaa6e9427fc663",
+      "size_in_bytes": 10789
+    },
+    {
+      "_path": "Library/include/aws/auth/signing_result.h",
+      "path_type": "hardlink",
+      "sha256": "05c2008fd961fd45ba83a0ee3ece63f7498451438d4ac19c3d0c64aa481cd23b",
+      "size_in_bytes": 5774
+    },
+    {
+      "_path": "Library/lib/aws-c-auth.lib",
+      "path_type": "hardlink",
+      "sha256": "0f0621f1d263639e0b899499892107dfeb0416ac047e6b9146f00f5bd89a0de8",
+      "size_in_bytes": 36962
+    },
+    {
+      "_path": "Library/lib/aws-c-auth/cmake/aws-c-auth-config.cmake",
+      "path_type": "hardlink",
+      "sha256": "1d883cf8dd4770a18cc8b4853e71f4723cd952be0b9c03ff11f03f83e450f00b",
+      "size_in_bytes": 708
+    },
+    {
+      "_path": "Library/lib/aws-c-auth/cmake/shared/aws-c-auth-targets-release.cmake",
+      "path_type": "hardlink",
+      "sha256": "2a3c2c49bc582748f343f5ca55964c15c0ccbc5d710dbb2522e677122294a11b",
+      "size_in_bytes": 927
+    },
+    {
+      "_path": "Library/lib/aws-c-auth/cmake/shared/aws-c-auth-targets.cmake",
+      "path_type": "hardlink",
+      "sha256": "458071e99d6a1c41fe26c1fe144614c6f7fd7e06f5914856e092f46b41a65448",
+      "size_in_bytes": 4354
+    }
+  ],
+  "paths_version": 1
+}
